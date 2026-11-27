@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- your pixel banner image -->
-<img src="banner.png" width="100%" alt="pixel banner">
+<img src="black-pixel-cat-banner.png" width="100%" alt="pixel banner">
 
 <!-- pixel font typing animation -->
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=3000&pause=1000&color=F25C54&center=true&vCenter=true&width=600&lines=Hi,+I'm+YOUR+NAME;Front-end+dev+in+training;Learning+CSS+Grid+%26+JS">
