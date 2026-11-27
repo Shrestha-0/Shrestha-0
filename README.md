@@ -1,16 +1,28 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Shrestha-0/Shrestha-0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- your pixel banner image -->
+<img src="banner.png" width="100%" alt="pixel banner">
 
-Here are some ideas to get you started:
+<!-- pixel font typing animation -->
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=3000&pause=1000&color=F25C54&center=true&vCenter=true&width=600&lines=Hi,+I'm+YOUR+NAME;Front-end+dev+in+training;Learning+CSS+Grid+%26+JS">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br><br>
+
+<img src="https://img.shields.io/badge/HTML5-0E7C7B?style=flat-square&logo=html5&logoColor=white">
+<img src="https://img.shields.io/badge/CSS3-F25C54?style=flat-square&logo=css3&logoColor=white">
+<img src="https://img.shields.io/badge/JavaScript-12263A?style=flat-square&logo=javascript&logoColor=white">
+<img src="https://img.shields.io/badge/Git-0E7C7B?style=flat-square&logo=git&logoColor=white">
+
+</div>
+
+## 👾 About me
+- Student at [your college], [your city]
+- Currently building my portfolio with CSS Grid
+- Fun fact: [something about you]
+
+## 🎮 Projects
+- [Portfolio site](link)
+- [Explore Nepal travel page](link)
+
+## 📬 Contact
+[GitHub](link) · [LinkedIn](link) · [Email](mailto:you@example.com)
